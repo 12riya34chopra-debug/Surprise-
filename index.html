@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy First Anniversary Hubbyyy ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(145deg, #fff7fb, #f9dce9);
+  color: #64273f;
+  font-family: Georgia, serif;
+}
+
+section {
+  min-height: 100vh;
+  padding: 55px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+h1, h2 {
+  text-align: center;
+  color: #8f315a;
+}
+
+h1 {
+  font-size: clamp(36px, 9vw, 68px);
+}
+
+h2 {
+  font-size: clamp(28px, 6vw, 48px);
+}
+
+.sub {
+  font: 16px Arial, sans-serif;
+  text-align: center;
+  color: #8b596c;
+}
+
+.envelope {
+  width: min(88vw, 430px);
+  height: 270px;
+  position: relative;
+  margin: 35px;
+  cursor: pointer;
+  filter: drop-shadow(0 18px 25px #7a315333);
+}
+
+.envbody {
+  position: absolute;
+  inset: 0;
+  background: #fff5f8;
+  border: 2px solid #d58aa7;
+  border-radius: 12px;
+}
+
+.flap {
+  position: absolute;
+  inset: 0 0 auto;
+  width: 100%;
+  height: 64%;
+  background: #f3c2d5;
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  transform-origin: top;
+  transition: 1s;
+  z-index: 3;
+  border: 2px solid #d58aa7;
+}
+
+.peek {
+  position: absolute;
+  left: 8%;
+  top: 15%;
+  width: 84%;
+  height: 76%;
+  background: white;
+  border-radius: 9px;
+  padding: 28px;
+  text-align: center;
+  z-index: 2;
+  transition: 1s;
+  font-family: Arial;
+}
+
+.envelope.open .flap {
+  transform: rotateX(180deg);
+}
+
+.envelope.open .peek {
+  transform: translateY(-110px);
+  transition-delay: .3s;
+}
+
+.card {
+  width: min(94vw, 800px);
+  padding: 30px;
+  border-radius: 26px;
+  background: #ffffffdd;
+  border: 1px solid #e6abc2;
+  box-shadow: 0 15px 45px #6e23401c;
+}
+
+.letter {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.photos {
+  width: min(1000px, 95vw);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.photo {
+  background: white;
+  padding: 9px 9px 24px;
+  box-shadow: 0 10px 28px #42152b22;
+  transform: rotate(var(--r));
+}
+
+.photo img {
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  display: block;
+}
+
+.cap {
+  text-align: center;
+  margin-top: 8px;
+  font: 14px 'Comic Sans MS', cursive;
+}
+
+button {
+  border: 0;
+  border-radius: 999px;
+  padding: 13px 22px;
+  background: #a83d67;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HOME PAGE -->
+
+<section id="home">
+
+<h1>
+Happy First Anniversary<br>
+Hubbyyy 🥹❤️🧿
+</h1>
+
+<p class="sub">
+I made a little something just for you...
+</p>
+
+<div class="envelope" id="env" onclick="openLetter()">
+
+<div class="envbody"></div>
+
+<div class="peek">
+💌<br>
+<b>For my handsome mann</b><br>
+<small>tap the envelope</small>
+</div>
+
+<div class="flap"></div>
+
+</div>
+
+<p class="sub">
+<b>Tap the envelope to open 💗</b>
+</p>
+
+</section>
+
+
+<!-- LOVE LETTER -->
+
+<section id="letter">
+
+<h2>💌 A letter for you</h2>
+
+<div class="card letter">
+
+Happy first anniversary hubbyyy 🥹❤️🧿
+
+<br><br>
+
+I wish ki tuc hmesha khush te baba ji sanu eda hi naal rkhn😌💕 dino din mnu tade nl pyar vdi ja rehaaa🫠🫀 tadi achayia te tade pyar ne mnu tade lyi deewana bna ta aa🫣🩷 tadi eyes ch jdo mei dekhdi aa n kithe hor dekhn nu e ni jee krda🫠💘👀 mnu aj v oh din ni bhulda jdo tuc propose kita c...oh meri life da best ni bestessttttt dayyy c sbto jada memorableee te khaass 🥹💕🪬
+
+<br><br>
+
+I loveee youuuu myyy babyyyy 😌❤️🫂💋 mei jina v tada kr pavagi osto hmesha vd kragi te tuhanuuu hmeshaaaaa pyaar krdi rvagiii 😌💕🌸😚🧿
+
+<br><br>
+
+Once again happy anniversary to myyy handsome mann 😌❤️🪬
+
+</div>
+
+</section>
+
+
+<!-- PHOTO GALLERY -->
+
+<section>
+
+<h2>📸 Our Little Memories</h2>
+
+<p class="sub">
+Every picture has a little piece of us. 🥹❤️
+</p>
+
+<div class="photos" id="photos"></div>
+
+</section>
+
+
+<!-- FINAL MESSAGE -->
+
+<section>
+
+<div class="card" style="text-align:center">
+
+<div style="font-size:55px">
+🫂❤️🧿
+</div>
+
+<h2>Still choosing you.</h2>
+
+<p class="sub" style="font-size:18px;line-height:1.7">
+
+dino din mnu tade nl pyar vdi ja rehaaa 🫠🫀
+
+<br>
+
+te tuhanuuu hmeshaaaaa pyaar krdi rvagiii 😌💕🌸
+
+</p>
+
+<button onclick="document.getElementById('home').scrollIntoView()">
+Back to the beginning 💗
+</button>
+
+</div>
+
+</section>
+
+
+<footer style="text-align:center;padding:25px;font-family:Arial;color:#87556b">
+
+Made with way too much love 🥹❤️
+
+</footer>
+
+
+<script>
+
+// OPEN THE ENVELOPE
+
+function openLetter() {
+
+  document.getElementById("env").classList.add("open");
+
+  setTimeout(function() {
+    document.getElementById("letter").scrollIntoView({
+      behavior: "smooth"
+    });
+  }, 1000);
+
+}
+
+
+// YOUR MEMORY PHOTOS
+
+const photos = [
+  {
+    src: "photos/memory1.jpg",
+    caption: "Our special moments ❤️"
+  },
+  {
+    src: "photos/memory2.jpg",
+    caption: "A memory to cherish 🥹"
+  },
+  {
+    src: "photos/memory3.jpg",
+    caption: "My favourite person 💗"
+  },
+  {
+    src: "photos/memory4.jpg",
+    caption: "Forever special 🧿"
+  }
+];
+
+const gallery = document.getElementById("photos");
+
+photos.forEach(function(photo, index) {
+
+  const div = document.createElement("div");
+
+  div.className = "photo";
+
+  div.style.setProperty(
+    "--r",
+    (index % 2 === 0 ? "-2deg" : "2deg")
+  );
+
+  const img = document.createElement("img");
+
+  img.src = photo.src;
+  img.alt = photo.caption;
+
+  const caption = document.createElement("div");
+
+  caption.className = "cap";
+  caption.textContent = photo.caption;
+
+  div.appendChild(img);
+  div.appendChild(caption);
+
+  gallery.appendChild(div);
+
+});
+
+</script>
+
+</body>
+</html>
